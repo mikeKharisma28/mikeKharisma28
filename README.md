@@ -2,10 +2,15 @@
 
 I am Michael, working as full time System Analyst in an Indonesian IT company. I also code in my free time and will always continue learning.
 - 🌱 I'm also working as freelance software engineer with .NET and Java backgrounds.
-- 🔭 I’m currently working Audit System and Master Plan Overhaul System using .NET 8.
-- 🔭 I’m currently working Bank Recon application using .NET 10 Blazor UI and REST API, implementing CQRS, JWT Auth, and SOLID principles, deployed on Azure cloud for prototyping
-- ✅ Built a prototype windows application for reading EEG.
-- 🔭 I’m also working on Procurement backend system and Procurement web, as my mini project and to sharpen my skill in Java development.
+- 🔭 Here is the list of projects I am currently working on:
+  - Bank Recon application (.NET 10, CQRS, Full stack)
+  - Location Detection Chatbot (Backend in .NET 10, Frontend in NextJS, PostgreSQL, PostGIS, Meta API Webhook, Redis, RabbitMQ)
+  - Experimental Petshop POS (Backend in Go, Frontend in NextJS, PostgreSQL)
+- ✅ And list of projects I worked on:
+  - Audit System (.NET Framework 4.5 MVC)
+  - Master Plan Overhaul System (.NET 6, CQRS, Full stack)
+  - Procurement application (Java Spring boot MVC + Thymeleaf, Full stack)
+- ⚡ Fun fact: I am also an System Analyst, tackling any kinds of technical documentations and design systems 😁
 
 <!--
 **mikeKharisma28/mikeKharisma28** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
