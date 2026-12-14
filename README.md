@@ -11,7 +11,7 @@ I am Michael, working as full time System Analyst in an Indonesian IT company. I
   - Master Plan Overhaul System (.NET 6, CQRS, Full stack)
   - Procurement application (Java Spring boot MVC + Thymeleaf, Full stack)
 - ⚡ Fun fact: I am also an System Analyst, tackling any kinds of technical documentations and design systems 😁
-- 💡 I am looking for some ideas, what project should I tackle next. I am interested in learning AI development. 
+- 💡 I am looking for some ideas on what project should I tackle next. Learning AI, LLM and RAG are becoming my priority in the future. 
 
 <!--
 **mikeKharisma28/mikeKharisma28** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
